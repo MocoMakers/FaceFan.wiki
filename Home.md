@@ -13,3 +13,7 @@ External References:
 http://www.lewisroberts.com/2015/05/15/raspberry-pi-mjpeg-at-30fps/
 https://wolfpaulus.com/journal/embedded/raspberrypi_webcam/
 http://www.dslreports.com/forum/r27231581-capture-mjpeg-streamer-stream-to-file-NOT-jpgs
+
+`sudo apt=get install vlc`
+`vlc -vvv http://[local-IP-of-Camera]:8080/video`
+`vlc -vvv http://[cameraIP]:8080/video --sout=file/ps:testing.mp4`
