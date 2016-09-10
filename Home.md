@@ -18,3 +18,4 @@ http://www.dslreports.com/forum/r27231581-capture-mjpeg-streamer-stream-to-file-
 `vlc -vvv http://[local-IP-of-Camera]:8080/video`<br>
 `vlc -vvv http://[cameraIP]:8080/video --sout=file/ps:testing.mp4`<br>
 `https://www.raspberrypi.org/forums/viewtopic.php?t=125367`
+`wget -O file.jpeg http://[cameraIP]:8080`
